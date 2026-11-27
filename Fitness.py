@@ -5,7 +5,7 @@ from sklearn.tree import DecisionTreeClassifier
 
 
 st.write(''' # Predicción: ¿La persona está en forma? ''')
-st.write('Modelo de árbol de decisión entrenado con datos de salud y estilo de vida.')
+
 
 st.header('Datos de evaluación')
 
