@@ -25,7 +25,7 @@ def user_input_features():
 
 df = user_input_features()
 
-datos = pd.read_csv('Energia_eolica_ODS7.csv', encoding='latin-1')
+datos = pd.read_csv('Energia_eolica_limpio.csv', encoding='latin-1')
 datos = datos.dropna()
 X = datos.drop(columns=['ID_Turbina', 'Eficiencia_Energetica_kWh'])
 y = datos['Eficiencia_Energetica_kWh']
